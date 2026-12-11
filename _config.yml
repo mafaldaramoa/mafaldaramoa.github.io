@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Mafalda Ramôa"
 title_separator          : "-"
 name                     : &name "Mafalda Ramôa"
-description              : &description "PhD Student"
+description              : &description "Postdoctoral Associate"
 url                      : https://mafaldaramoa.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "mafaldaramoa/mafaldaramoa.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Mafalda Ramôa"
   avatar           : "profile.jpg"
-  bio              : "PhD student working in quantum computing"
+  bio              : "Postdoctoral Associate working on quantum computing"
   location         : "Virginia Tech, USA"
   employer         :
 #  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
